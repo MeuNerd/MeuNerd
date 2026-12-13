@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👾 Meu Nerd OFC
 
-<!--
-**MeuNerd/MeuNerd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎮 **Criador de conteúdo tech** — tutoriais, emuladores, games e o universo **Setup DeX** (Samsung DeX).
 
-Here are some ideas to get you started:
+📱 Também crio **apps Android** para a comunidade: Launcher Nerd, Overlay Nerd, Meu Nerd OFC e **Câmera USB Nerd**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📦 Baixe meus apps
+
+👉 **[Site oficial e downloads](https://meunerdofc.meunerdofc.workers.dev/#/downloads)**
+
+## 📺 Acompanhe
+
+- ▶️ [YouTube — @setupdexofc](https://www.youtube.com/@setupdexofc)
+- 📸 [Instagram — @meunerdofc](https://www.instagram.com/meunerdofc)
+- 🌐 [Site oficial](https://meunerdofc.meunerdofc.workers.dev/)
+
+## 💬 Comunidade
+
+Dúvidas, ideias e sugestões de apps e tutoriais são bem-vindas — participe pelo site oficial. 🚀
